@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "burette" do
-  version "2026.12.21"
-  sha256 "f222f2387dfcb3c319b889cbf94a4a1c2f9dc74c8ee5cc0a3dcbd9ec7a182871"
+  version "2026.12.36"
+  sha256 "15b3c4a9725ce941f957ee9910fd9c64c7b03932ba475afe93afa16314980f71"
 
   url "https://github.com/SergeiNikolenko/Burette/releases/download/v#{version}/Burette-#{version}.zip"
   name "Burette"
